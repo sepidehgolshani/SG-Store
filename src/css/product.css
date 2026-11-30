@@ -1,0 +1,308 @@
+/* PRODUCT CARD */
+
+.product-card {
+  border-radius: 18px !important;
+  border: none !important;
+  transition: transform 0.5s ease-in-out, box-shadow 0.3s ease-in-out;
+  width: 100%;
+  min-width: 280px !important;
+  max-width: 350px !important;
+  height: 100% !important;
+  min-height: 480px;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  position: relative;
+  box-shadow: 2px 4px 12px #00000014;
+  overflow: hidden;
+  justify-content: space-between; /* Ensure the card content is spaced */
+  align-items: center; /* Center-align items */
+}
+
+.product-card:hover {
+  transform: scale(1.01) !important; /* Slightly increase the scale on hover */
+  box-shadow: 4px 8px 18px rgba(0, 0, 0, 0.2) !important;
+  transition: transform 0.3s ease-in-out !important;
+}
+
+.product-name {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.007em;
+  line-height: 1.15;
+  color: #1d1d1f;
+  font-family: SF Pro Display, SF Pro Icons, Helvetica Neue, Helvetica, Arial,
+    sans-serif;
+  padding: 30px 30px 16px 30px;
+  margin-bottom: 0px;
+  margin-top: 10px;
+}
+
+.product-img {
+  width: 100% !important;
+  height: 250px !important; /* Ensure the image takes up the full height of the card */
+  object-fit: contain !important; /* Maintain aspect ratio, but ensure the image fits */
+}
+
+.card-img-wrapper {
+  position: relative;
+}
+
+.card {
+  position: relative;
+}
+
+.take-a-close-look-btn {
+  position: absolute;
+  top: 50%; /* Center the button vertically */
+  left: 50%; /* Center the button horizontally */
+  transform: translate(-50%, -50%); /* Adjust the button's position */
+  background-color: rgba(0, 0, 0, 0.9); /* Slightly transparent black */
+  color: #eee;
+  border: none;
+  width: 170px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-radius: 20px !important;
+  font-size: 1rem;
+  display: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease-in-out; /* Smooth hover effect */
+  border-radius: 0px; /* No rounded corners */
+}
+
+.take-a-close-look-btn:hover {
+  color: #000;
+  background-color: rgba(254, 250, 255, 0.9);
+}
+
+/* Show button when the entire card is hovered */
+.card:hover .take-a-close-look-btn {
+  display: block;
+}
+
+/* Style for the color circle options */
+.color-options {
+  display: flex;
+  justify-content: flex-start; /* Aligns items to the left, you can change this to center or space-between */
+  gap: 10px; /* Adds spacing between color options */
+}
+
+.color-circle {
+  width: 15px; /* Adjust size as needed */
+  height: 15px; /* Adjust size as needed */
+  border: 1px solid #bbb; /* Adds a border to the selected color */
+  border-radius: 50%; /* Makes the circle */
+}
+
+.product-price {
+  position: absolute;
+  left: 20px;
+  bottom: 10px;
+}
+
+.buy-btn {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  border: 1px solid #ffffff !important;
+  border-radius: 20px !important;
+  transition: background-color 0.3s ease, color 0.3s ease !important;
+  padding: 6px 18px 6px 18px !important;
+}
+
+.buy-btn:hover {
+  border: 1px solid #e6e6fa !important;
+}
+
+/* Customize the favorite button style */
+.favorite-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: pointer;
+  font-size: 1.5rem;
+}
+
+/******************************* SWIPER *******************************/
+/* Custom button styles for light gray circular navigation buttons */
+.product-swiper-button-next,
+.product-swiper-button-prev {
+  background-color: #d3d3d3; /* Light gray background color */
+  border-radius: 50%; /* Circular shape */
+  width: 50px; /* Smaller button size */
+  height: 50px; /* Smaller button size */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff; /* White color for the arrows */
+  font-size: 24px !important; /* Smaller arrow size */
+  opacity: 0.5; /* Slight transparency */
+  transition: background-color 0.3s, opacity 0.3s; /* Smooth hover effect */
+  position: absolute; /* Keep buttons on top */
+  top: 50%; /* Vertically centered */
+  transform: translateY(-50%); /* Ensure perfect vertical centering */
+  z-index: 10; /* Ensure buttons are above other elements */
+  padding: 0px;
+}
+
+/* تنظیم موقعیت دکمه‌های قبل و بعد */
+.product-swiper-button-prev {
+  left: 10px; /* فاصله از سمت چپ */
+}
+
+.product-swiper-button-next {
+  right: 10px; /* فاصله از سمت راست */
+}
+
+.product-swiper-button-next::after,
+.product-swiper-button-prev::after {
+  font-family: "Arial", sans-serif; /* Use a simple font for arrows */
+  font-size: 14px !important; /* Smaller arrow size */
+  color: #888; /* Default dark gray color for arrows */
+  content: ""; /* Right arrow */
+}
+
+/* Hover effect for the buttons */
+.product-swiper-button-next:hover,
+.product-swiper-button-prev:hover {
+  background-color: #a0a0a0; /* Darker gray on hover */
+  opacity: 0.8; /* Full opacity on hover */
+  color: #444 !important; /* White color for arrows on hover */
+}
+
+/* Initially hide the prev button at the first slide */
+.product-swiper-button-prev {
+  display: none;
+}
+
+/******************************* Modal *******************************/
+.rounded-modal .modal-content {
+  border-radius: 30px; /* گرد کردن گوشه‌های مودال */
+  padding: 5px;
+  margin: 5px;
+  border: none;
+  outline: none;
+}
+
+.rounded-modal .modal-header,
+.rounded-modal .modal-body {
+  border: none !important;
+}
+
+.rounded-modal .modal-footer {
+  border: none !important;
+}
+
+.custom-close-button .btn-close {
+  background-color: lightgray; /* Remove default background */
+  border-radius: 50%;
+  padding: 10px !important;
+}
+
+.custom-close-button .btn-close:focus {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important; /* Add this to remove box shadow */
+}
+
+.viewBag-btn {
+  width: 90%;
+  border: 1px solid #a8a5a5;
+  border-radius: 40px !important;
+  background-color: white;
+  color: black;
+  padding: 15px;
+  font-weight: bolder;
+  transition: all 0.3s ease-in-out;
+  font-family: "system-ui", "-apple-system", "Segoe UI", Roboto,
+    "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  font-size: 16px;
+}
+
+.viewBag-btn:hover {
+  border: 1px solid #000000 !important;
+}
+
+.checkout-btn {
+  width: 90%;
+  border-radius: 40px !important;
+  padding: 15px !important;
+  font-weight: bold;
+  transition: all 0.3s ease-in-out;
+}
+
+/******************************* PRODUCT MODAL *******************************/
+/* Ensure the modal carousel container has a relative position */
+.modal-carousel {
+  position: relative;
+}
+
+.modal-header {
+  border-bottom: none !important;
+}
+
+.color-circle-modal {
+  width: 25px; /* Adjust size as needed */
+  height: 25px; /* Adjust size as needed */
+  border-radius: 50%; /* Makes the circle */
+  border: 1px solid #bbb; /* Adds a border to the selected color */
+  cursor: pointer;
+  transition: transform 0.2s ease; /* Optional: Add a smooth scale effect when hovering */
+}
+
+.color-circle-modal.selected {
+  transform: scale(1.1); /* Slightly enlarge the selected color */
+  outline: 2px solid #6d1fe9 !important;
+  border: 2px solid #fff; /* Adds a border to the selected color */
+}
+
+/* Custom Carousel Icons */
+.modal-crousel-icon {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: #d3d3d3; /* Circle background color */
+  border-radius: 50%; /* Make it circular */
+  width: 45px; /* Circle size */
+  height: 45px; /* Circle size */
+  text-align: center; /* Centering the arrow horizontally */
+  line-height: 45px; /* Centering the arrow vertically */
+  font-size: 24px; /* Arrow size */
+  cursor: pointer;
+  color: #fff; /* White arrow color */
+  opacity: 0.5; /* Slight transparency */
+  transition: background-color 0.3s, opacity 0.3s; /* Smooth hover effect */
+}
+
+.modal-crousel-icon:hover {
+  background-color: #cecece; /* Darker gray on hover */
+  opacity: 0.8 !important; /* Full opacity on hover */
+  color: #888; /* Default dark gray color for arrows */
+}
+
+/* Custom carousel indicators */
+.custom-indicators .indicator-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0px 6px;
+  border: none;
+  background-color: #ccc; /* Inactive color */
+  transition: background-color 0.3s ease;
+  cursor: pointer;
+  opacity: 0.8;
+}
+
+.custom-indicators .indicator-dot.active {
+  background-color: gray; /* Active color */
+  opacity: 0.8 !important; /* Full opacity on hover */
+}
+
+.custom-indicators .indicator-dot:hover {
+  background-color: #888; /* Optional hover effect */
+  opacity: 0.8 !important; /* Full opacity on hover */
+}

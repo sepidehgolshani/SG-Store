@@ -1,0 +1,54 @@
+/* Vertical line styles */
+.vertical-line {
+  height: 120px; /* Adjust as needed */
+  width: 1px;
+  background-color: #ccc;
+  margin: 0 10px;
+}
+
+/* Button styles */
+.custom-prev-btn-store,
+.custom-next-btn-store {
+  background: none;
+  border: none;
+  padding: 0;
+  font-size: 24px;
+  cursor: pointer;
+  color: #444;
+}
+
+.custom-prev-btn-store:disabled,
+.custom-next-btn-store:disabled {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+
+/* Swiper slide styling */
+.store-swiper-container .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer; /* Ensure the cursor shows as clickable */
+}
+
+.store-swiper-container .swiper-slide img {
+  pointer-events: none !important; /* Prevent the image from blocking pointer events */
+  width: 75px;
+  height: 75px;
+  object-fit: contain; /* Maintain aspect ratio */
+}
+
+/* Optional: Style the link container to ensure it's clickable */
+.store-swiper-container .swiper-slide a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+}
+
+/* Hover effect for links */
+.icons-link:hover {
+font-weight: bold;
+  text-decoration: underline !important;
+}

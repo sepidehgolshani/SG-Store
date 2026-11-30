@@ -1,0 +1,344 @@
+.home-cover {
+  position: relative;
+  max-width: 100%;
+  height: 80vh; /* Full viewport height */
+  background-image: url("../assets/images/home/cover1.jpeg");
+  background-size: cover; /* Ensure the image covers the entire section */
+  background-position: center; /* Center the image */
+  border-radius: 30px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+.text-pos {
+  position: absolute;
+  left: 50%; /* Positioning the button towards the center */
+  top: 20%; /* Vertically center the button */
+  transform: translateX(-50%) translateY(-50%); /* Adjust to exact center */
+  text-align: center;
+  width: 100%;
+}
+
+.custom-btn {
+  background-color: transparent;
+  color: #ffffff !important;
+  border: 1px solid #ffffff !important;
+  border-radius: 20px !important;
+  transition: background-color 0.3s ease, color 0.3s ease !important; /* Smooth hover transition */
+  padding: 3px 18px 3px 18px !important;
+}
+
+.custom-btn:hover {
+  color: #000000 !important;
+  border: 1px solid #e6e6fa !important;
+  background-color: #e6e6fa !important; /* Darker shade on hover */
+}
+
+.text-shadow {
+  text-shadow: 3px 3px 5px #2997ff, /* آبی */ -3px -3px 5px #a972ff,
+    /* بنفش */ 3px -3px 5px #43b9b9, /* صورتی */ -3px 3px 5px #f388dc,
+    /* نارنجی */ 4px 4px 6px #e4e48b; /* زرد */
+}
+
+.btn1-pos {
+  position: absolute;
+  left: 50%; /* Positioning the button towards the center */
+  top: 90%; /* Vertically center the button */
+  transform: translateX(-50%) translateY(-50%); /* Adjust to exact center */
+  text-align: center;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .home-cover {
+    height: 60vh; /* Reduce height on smaller screens if needed */
+    background-size: cover; /* Ensures image maintains cover behavior */
+  }
+}
+
+@media (max-width: 430px) {
+  .home-cover {
+    height: 50vh !important; /* Reduce height on smaller screens if needed */
+    background-size: cover; /* Ensures image maintains cover behavior */
+  }
+}
+
+.products-section {
+  padding: 3rem 0;
+}
+
+.products-section h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #333;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 70vh;
+  object-fit: cover;
+  transition: all 0.5s ease-in-out;
+}
+
+@media (max-width: 768px) {
+  .carousel-inner img {
+    height: 60vh;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-inner img {
+    height: 50vh;
+  }
+}
+
+/*************************** VIDEO COMPONET ***************************/
+.video-container {
+  position: relative; /* Allows absolute positioning of the button */
+  width: 100%; /* Full width of the container */
+  height: 70vh; /* 70% of the viewport height */
+  display: flex; /* Flexbox to center content */
+  justify-content: center; /* Center the content horizontally */
+  align-items: center; /* Center the content vertically */
+  overflow: hidden; /* Prevent the video from overflowing the container */
+}
+
+.video-element {
+  width: 100%; /* Video takes full width of the container */
+  height: 100%; /* Video takes full height of the container */
+  object-fit: cover; /* Ensure the video covers the container without distortion */
+  border-radius: 20px; /* Rounded corners for the video */
+}
+
+.play-pause-button {
+  position: absolute; /* Position the button relative to the container */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  top: 85%; /* Vertically center the button */
+  right: 5%; /* Horizontally center the button */
+  transform: translate(
+    -50%,
+    -50%
+  ); /* Adjust the button's position to truly center it */
+  background-color: rgba(232, 232, 237, 0.9);
+  color: rgb(105, 104, 104); /* Dark text color for contrast */
+  border: none; /* Remove default border */
+  border-radius: 50%; /* Make the button circular */
+  width: 40px; /* Set the width and height of the button */
+  height: 40px;
+  outline: none; /* Remove the default outline */
+  font-size: 16px; /* Size the icon inside the button */
+  cursor: pointer; /* Change the cursor to pointer on hover */
+  transition: background-color 100ms linear, color 100ms linear,
+    border 100ms linear; /* Smooth transition */
+  box-sizing: border-box;
+}
+
+/* Apply a blue border when the button is focused */
+.play-pause-button:focus {
+  border: 3px solid #f7f7f7; /* Blue border on focus */
+  outline: 2px solid #007bff !important; /* Red outline when focused */
+}
+
+/***************************************** SPECIAL OFFERS *****************************************/
+
+/* Style for the special offer image */
+.special-offer-img {
+  height: 400px; /* Sets the height of the image to 400px */
+  object-fit: cover; /* Ensures the image covers the container without stretching, cropping it if necessary */
+}
+
+/* Style for the timer box */
+.timer-box {
+  background: rgba(
+    0,
+    0,
+    0,
+    0.3
+  ); /* Sets a semi-transparent black background with 30% opacity */
+  padding: 5px 10px; /* Adds 5px padding on top and bottom, and 10px padding on left and right */
+  border-radius: 10px; /* Rounds the corners of the box with a 10px radius */
+}
+
+/***************************************** INFO CARDS *****************************************/
+
+/* Card Styles */
+.info-card {
+  height: 270px !important; /* Set a fixed height for the cards */
+  width: 100% !important; /* Let the card take up available space (full width) */
+  width: 300px !important; /* Limit the card's width to 300px */
+  padding: 10px; /* Add space inside the card around the content */
+  margin: 10px; /* Add space outside the card */
+  border-radius: 15px !important; /* Round the corners of the card with a radius of 15px */
+  transition: scale 0.3s ease-in-out, box-shadow 0.3s ease-in-out; /* Smooth transition effect for scaling and shadow on hover */
+}
+
+.info-card:hover {
+  cursor: pointer; /* Change the cursor to a pointer when hovering over the card */
+  scale: 1.02; /* Slightly enlarge the card on hover */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); /* Add a soft shadow to the card on hover */
+}
+
+/* Style for the black circular button */
+.info-card-button {
+  width: 35px; /* Set the button's width */
+  height: 35px; /* Set the button's height */
+  background-color: black; /* Set the background color of the button to black */
+  color: rgb(214, 212, 212); /* Set the text color to a light grey */
+  border-radius: 50%; /* Make the button round by setting the border radius to 50% */
+  border: none; /* Remove the button's border */
+  display: flex; /* Use flexbox layout to align content inside the button */
+  align-items: center; /* Vertically center the button content */
+  justify-content: center; /* Horizontally center the button content */
+  font-size: 20px; /* Set the font size for any text inside the button */
+  position: absolute; /* Position the button absolutely inside the card */
+  bottom: 10px; /* Position the button 10px from the bottom of the card */
+  right: 10px; /* Position the button 10px from the right of the card */
+  cursor: pointer; /* Change the cursor to a pointer when hovering over the button */
+  transition: background-color 0.3s ease; /* Smooth transition effect for background color on hover */
+}
+
+/* Hover effect for the button */
+.info-card-button:hover {
+  color: #fafafc; /* Change the text color to off-white when hovering over the button */
+}
+
+.info-card-button-icon {
+  font-size: 24px; /* Set the font size for the icon inside the button */
+}
+
+/* Navigation Buttons */
+.info-card-swiper-buttons {
+  position: absolute; /* Position the navigation buttons absolutely within the card */
+  top: 100%; /* Position the buttons just below the card */
+  right: 10px; /* Position the buttons 10px from the right of the card */
+  display: flex; /* Use flexbox layout to arrange the buttons horizontally */
+  gap: 10px; /* Add a gap of 10px between the buttons */
+  z-index: 10; /* Ensure the navigation buttons appear above other content */
+}
+
+/* Default styles for navigation buttons */
+.info-card-swiper-button-prev,
+.info-card-swiper-button-next {
+  width: 40px; /* Set the width of the navigation buttons */
+  height: 40px; /* Set the height of the navigation buttons */
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.1
+  ); /* Set a semi-transparent black background for the buttons */
+  display: flex; /* Use flexbox layout to center the content in the buttons */
+  align-items: center; /* Vertically center the content inside the buttons */
+  justify-content: center; /* Horizontally center the content inside the buttons */
+  border-radius: 50%; /* Make the buttons round by setting the border radius to 50% */
+  transition: background-color 0.3s ease; /* Smooth transition effect for background color on hover */
+  cursor: pointer; /* Change the cursor to a pointer when hovering over the buttons */
+}
+
+/* Active state (when button can be used) */
+.info-card-swiper-button-prev.active,
+.info-card-swiper-button-next.active {
+  background-color: #c2c2c2; /* Set the background color to light grey for active buttons */
+  color: gray; /* Set the icon color to gray for active buttons */
+  opacity: 0.8; /* Slightly reduce the opacity for active buttons */
+  cursor: pointer; /* Keep the cursor as a pointer for active buttons */
+}
+
+/* Inactive state (when button is disabled) */
+.info-card-swiper-button-prev.inactive,
+.info-card-swiper-button-next.inactive {
+  background-color: #d3d3d3; /* Set the background color to light grey for inactive buttons */
+  color: #fff; /* Set the icon color to white for inactive buttons */
+  opacity: 0.5; /* Reduce the opacity to make the buttons look disabled */
+}
+
+/* Hover effect (only for active buttons) */
+.info-card-swiper-button-prev.active:hover,
+.info-card-swiper-button-next.active:hover {
+  background-color: rgba(
+    0,
+    0,
+    0,
+    0.3
+  ); /* Darken the background on hover for active buttons */
+  color: #444; /* Change the icon color to dark grey on hover for active buttons */
+}
+
+/* Unique Modal Styles */
+.modal-info-card {
+  position: fixed; /* Position the modal overlay fixed on the screen */
+  top: 0; /* Align the top of the overlay with the top of the screen */
+  left: 0; /* Align the left of the overlay with the left of the screen */
+  width: 100%; /* Set the width of the overlay to cover the entire screen */
+  height: 100%; /* Set the height of the overlay to cover the entire screen */
+  background-color: rgba(0, 0, 0, 0.5); /* Semi-transparent black background */
+  backdrop-filter: blur(5px); /* Apply a blur effect to the background */
+  display: flex; /* Use flexbox to center the modal content */
+  justify-content: center; /* Horizontally center the modal content */
+  align-items: center; /* Vertically center the modal content */
+  z-index: 1050; /* Ensure the modal overlay is above all other content */
+}
+
+/* Modal content */
+.modal-info-card-content {
+  background-color: #fff; /* Set the modal content background color to white */
+  padding: 50px; /* Add padding inside the modal content */
+  border-radius: 20px; /* Round the corners of the modal content with a radius of 20px */
+  position: relative; /* Position the modal content relative to its parent container */
+  max-width: 500px; /* Set a maximum width of 500px for the modal content */
+  width: 90%; /* Set the width of the modal content to 90% of the parent container */
+  max-height: 80vh; /* Set a maximum height of 80% of the viewport height */
+  overflow-y: auto; /* Enable vertical scrolling if the content overflows */
+}
+
+/* Close button styling */
+.modal-close-btn {
+  width: 35px; /* Set the width of the close button */
+  height: 35px; /* Set the height of the close button */
+  background-color: black; /* Set the background color of the close button to black */
+  color: rgb(
+    214,
+    210,
+    210
+  ); /* Set the color of the text (icon) to light grey */
+  border-radius: 50%; /* Make the close button round */
+  border: none; /* Remove the border of the close button */
+  display: flex; /* Use flexbox layout to center the content inside the button */
+  align-items: center; /* Vertically center the icon inside the button */
+  justify-content: center; /* Horizontally center the icon inside the button */
+  font-size: 30px; /* Set the font size of the close icon */
+  position: absolute; /* Position the close button absolutely inside the modal */
+  top: 15px; /* Position the button 15px from the top of the modal */
+  right: 15px; /* Position the button 15px from the right of the modal */
+  cursor: pointer; /* Change the cursor to a pointer when hovering over the button */
+  transition: background-color 0.3s ease; /* Smooth transition effect for background color on hover */
+}
+
+/* Close button hover effect */
+.modal-close-btn:hover {
+  color: #fafafc; /* Change the icon color to off-white when hovering over the close button */
+}
+
+/* Media Query: Applies styles to devices with a viewport width of 365px or less */
+@media (max-width: 365px) {
+  /* Style for elements with the 'info-card' class */
+  .info-card {
+    padding: 0px; /* Removes padding inside the card */
+    margin: 2px; /* Adds a 2px margin around the card */
+    max-width: 250px !important; /* Sets the maximum width of the card to 250px, overriding other width settings */
+  }
+
+  /* Style for elements with the 'modal-info-card-content' class */
+  .modal-info-card-content {
+    padding: 20px; /* Adds 20px padding inside the modal content */
+  }
+
+  /* Style for elements with the 'modal-close-btn' class */
+  .modal-close-btn {
+    font-size: 24px; /* Sets the font size of the close button to 24px */
+  }
+}
+
+/*****************************************  *****************************************/

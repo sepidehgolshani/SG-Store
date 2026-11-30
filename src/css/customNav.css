@@ -1,0 +1,230 @@
+.brand-logo {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.navbar-icons {
+  background: transparent; /* Light gray background */
+  border: none;
+  border-radius: 50% !important;
+  padding: 6px !important;
+  width: 36px; /* Ensures perfect circle */
+  height: 36px;
+  color: #495057 !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background 0.3s ease-in-out;
+}
+
+.navbar-icons:hover {
+  background: #e5e5e5; /* Slightly darker shade on hover */
+}
+
+.navbar-toggler {
+  margin-left: 20px;
+  border: none !important;
+  outline: none;
+  color: #495057 !important;
+  box-shadow: none !important;
+}
+
+.nav-item-heading {
+  font-size: 1.1rem !important;
+  color: #000 !important;
+  font-weight: bolder;
+}
+
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: fixed;
+    top: 0;
+    right: 0;
+    height: 100vh;
+    width: 250px;
+    background-color: #fff;
+    z-index: 10001;
+    padding: 20px;
+    transition: transform 0.5s ease-in-out;
+    box-shadow: -2px 0 8px rgba(0, 0, 0, 0.1);
+  }
+
+  .nav-item-heading {
+    margin-top: 10px !important;
+    font-size: 1.2rem !important;
+    color: #000000 !important;
+    font-weight: 600;
+    margin-left: 20px !important;
+  }
+}
+
+.navbar-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  backdrop-filter: blur(4px); /* Blur background */
+  background-color: rgba(0, 0, 0, 0.1); /* Optional semi-dark overlay */
+  z-index: 10000;
+}
+
+.cart-items-count {
+  position: absolute;
+  top: 2px; /* Adjust to position it correctly */
+  right: -8px; /* Adjust based on your design */
+  border-radius: 10px;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #73777a; /* Red for better visibility */
+  color: #fff;
+  padding: 2px 6px;
+  min-width: 18px;
+  height: 18px;
+  font-weight: bold;
+}
+
+/********************* SEARCH BAR *********************/
+.search-active {
+  background-color: white;
+}
+.search-active .container-fluid {
+  background-color: white;
+}
+.search-active .navbar {
+  background-color: white !important;
+}
+
+.search-overlay {
+  position: fixed !important;
+  top: 70px; /* Adjust the top value to match the height of the navbar */
+  left: 0;
+  right: 0;
+  bottom: 0;
+  backdrop-filter: blur(5px); /* Blur effect */
+  background-color: rgba(255, 255, 255, 0.5); /* Light white with 50% opacity */
+  z-index: 9998; /* Behind the navbar and search bar */
+  -webkit-backdrop-filter: blur(5px); /* For Safari compatibility */
+}
+
+.search-open {
+  background-color: white !important;
+  box-shadow: none !important;
+}
+
+.search-bar {
+  background-color: white;
+  z-index: 10000;
+  position: fixed;
+  left: 0;
+  right: 0;
+  padding: 40px !important;
+}
+
+.search-group {
+  border-radius: 25px;
+  background-color: #e5e5e5;
+  width: 75%;
+}
+
+.search-group:hover {
+  background-color: #cacacb;
+}
+
+.search-input {
+  border: none !important;
+  outline: none;
+  box-shadow: none;
+  background-color: transparent;
+  width: 100%;
+}
+
+.search-input::placeholder {
+  color: #495057;
+  font-weight: bolder;
+}
+
+.close-search {
+  font-weight: 600;
+  border: none;
+  background: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.close-search:hover {
+  color: #495057;
+}
+
+.search-icon {
+  background: #e5e5e5;
+  border: none;
+  border-radius: 50% !important;
+  padding: 15px !important;
+  color: #333333 !important;
+  cursor: pointer;
+  transition: background 0.3s ease-in;
+}
+
+.search-icon:hover {
+  background: #b9b9b9; /* Light gray background */
+}
+
+.popular-search button {
+  color: #111;
+  font-weight: bolder;
+  border: none;
+  padding: 5px 10px 5px 10px;
+  margin-right: 10px;
+  margin-top: 10px;
+  border-radius: 20px;
+  background-color: #e5e5e5;
+}
+
+.popular-search button:hover {
+  background-color: #d2d2d4;
+}
+
+.search-results {
+  max-height: 400px; /* Prevents overflow of results */
+  overflow-y: auto; /* Adds a scrollbar if there are many results */
+  padding: 10px;
+  background-color: white; /* Optional: to make the results stand out */
+}
+
+/* Individual search result item */
+.search-result-item {
+  display: flex;
+  align-items: center;
+  padding: 5px 0;
+  cursor: pointer;
+  transition: color 0.1s ease-in;
+}
+
+.search-result-item:hover {
+  color: black;
+  font-weight: 600;
+}
+
+.search-result-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  margin-right: 10px; /* Space between image and text */
+}
+
+.search-result-item span {
+  font-size: 14px;
+  color: #333; /* Dark text color */
+  flex-grow: 1;
+}
+
+.search-results .text-muted {
+  color: #888; /* Lighter color for "No results found." text */
+  padding: 10px;
+  text-align: center;
+}

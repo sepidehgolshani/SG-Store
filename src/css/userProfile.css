@@ -1,0 +1,40 @@
+/* Custom underline input */
+.input-underline {
+  border: none !important;
+  border-bottom: 1px solid #000 !important;
+  border-radius: 0 !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  font-size: 0.9rem;
+  line-height: 1.2 !important;
+  margin-bottom: 0.25rem;
+}
+
+/* Focus state with Bootstrap 5 reset */
+.input-underline:focus {
+  outline: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+input.input-underline:-webkit-autofill,
+input.input-underline:-webkit-autofill:hover,
+input.input-underline:-webkit-autofill:focus,
+input.input-underline:-webkit-autofill:active {
+  box-shadow: 0 0 0px 1000px transparent inset !important;
+  -webkit-text-fill-color: #000 !important;
+  background-color: transparent !important;
+  transition: background-color 5000s ease-in-out 0s !important;
+  border-bottom: 1px solid #000 !important;
+}
+
+.small-label {
+  font-size: 0.7rem; /* Adjust the size as needed */
+}
+
+.small-placeholder::placeholder {
+  font-size: 0.8rem; /* Adjust the size as needed */
+  color: #999; /* Optional: makes it lighter */
+}
+
+
