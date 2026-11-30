@@ -6,16 +6,25 @@ import VideoComponent from "../components/homeComponents/videoComponent";
 import SpecialOffers from "../components/homeComponents/specialOffers";
 import InfoCards from "../components/homeComponents/infoCards";
 
+import logo from "../assets/images/logo.png";
+
 const Home = () => {
   return (
-    <div className="container-fluid px-0 text-secondary">
-      <div className="row p-5 my-5">
-        <div className="col-md-6">
-          <h1 className="fw-bold display-4">S&G</h1>
+    <div className="container-fluid px-0 text-black">
+      <div className="row align-items-center p-3 my-5">
+        <div className="col-md-5 text-center">
+          <img
+            src={logo}
+            alt="SG Store Logo"
+            className="img-fluid"
+            style={{ maxWidth: "300px" }}
+          />
         </div>
-        <div className="col-md-6">
-          <h3 className="fs-3">
-            Your go-to store for effortlessly purchasing the products you love.
+
+        <div className="col-md-7 text-center text-md-start">
+          <h3 className="fs-3 mb-0 ">
+            Discover a world of innovative technology, premium quality, and
+            modern designs, carefully selected to enhance your everyday life.
           </h3>
         </div>
       </div>
