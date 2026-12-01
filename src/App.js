@@ -1,5 +1,5 @@
 import React from "react";
-import { HashRouter  as Router, Routes, Route } from "react-router-dom";
+import { HashRouter as Router, Routes, Route } from "react-router-dom";
 import CustomNav from "./components/customNav";
 import Footer from "./components/footer";
 import Home from "./pages/home";
